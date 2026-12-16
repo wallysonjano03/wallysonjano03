@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:0A1628,100:03050A&height=220&section=header&text=James%20Jano&fontSize=58&fontAlignY=35&desc=TECH%20LEADER%20%7C%20SENIOR%20ENGINEER%20%7C%20AI%20AGENTS&descAlignY=58&descSize=14&animation=fadeIn&fontColor=E8F4FF&descColor=00E5FF" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3200&pause=900&color=00E5FF&center=true&vCenter=true&multiline=true&repeat=true&width=780&height=80&lines=Initializing+systems...;Backend+Java+%C2%B7+Kafka+%C2%B7+Microservices;IA+Generativa+%26+Agentes+de+SDLC;Building+mission-critical+software" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3200&pause=900&color=00E5FF&center=true&vCenter=true&multiline=true&repeat=true&width=780&height=120&lines=Initializing+systems...;Backend+Java+%C2%B7+Kafka+%C2%B7+Microservices;IA+Generativa+%26+Agentes+de+SDLC;Building+mission-critical+software" alt="Typing SVG" />
 </a>
 
 <br/>
